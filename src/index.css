@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+@media print {
+  body { background-color: #fff !important; color: #000 !important; }
+  .print-hidden { display: none !important; }
+  .print-container { display: block !important; grid-template-columns: 1fr !important; }
+  .print-column { display: block !important; width: 100% !important; grid-column: auto !important; }
+  .print-card { page-break-inside: avoid; }
+  .print-header { text-align: center; margin-bottom: 2rem; display: block !important; }
+  .print-header h1 { color: #000; }
+}
